@@ -1,4 +1,4 @@
-![David Thompson — Software engineering and systems design](assets/header.svg)
+![David Thompson — Software engineering and systems design](assets/00-orbital-recommended-v3.png)
 
 Software engineer focused on dependable systems, practical tools, and evidence-driven engineering.
 
