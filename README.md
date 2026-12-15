@@ -18,4 +18,4 @@ Software engineer focused on dependable systems, practical tools, and evidence-d
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/dnthompson54/)
-<!-- Add portfolio link after GitHub Pages is published. -->
+- [Personal portfolio](https://davidt0504.github.io/)
