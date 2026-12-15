@@ -1,16 +1,21 @@
-## Hi there 👋
+![David Thompson — Software engineering and systems design](assets/header.svg)
 
-<!--
-**davidt0504/davidt0504** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer focused on dependable systems, practical tools, and evidence-driven engineering.
 
-Here are some ideas to get you started:
+## Areas of focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Software architecture, modeling and simulation
+- Applied AI, automation, and software verification
+- Local-first tools and thoughtful product development
+
+## Selected public work
+
+| Project | Description |
+| --- | --- |
+| [Archive to CBZ Converter](https://github.com/davidt0504/cbz_converter) | Python command-line tool for batch conversion of comic and manga archives into CBZ. |
+| [Household meal-planning app](https://github.com/davidt0504/MealMate) | In-development household planning application using Flutter, Rust, and local SQLite storage. |
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/dnthompson54/)
+<!-- Add portfolio link after GitHub Pages is published. -->
